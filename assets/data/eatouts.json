@@ -1,8 +1,20 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 82,
+  "totalPlaces": 84,
   "places": [
+    {
+      "name": "Rocky's Cafe",
+      "rating": "4.4",
+      "category": "Continental restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rocky%27s%20Cafe"
+    },
+    {
+      "name": "Aashiana Restaurant",
+      "rating": "4.2",
+      "category": "Indian restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aashiana%20Restaurant"
+    },
     {
       "name": "Chai Fellows",
       "rating": "4.9",
@@ -110,18 +122,6 @@
       "rating": "4.1",
       "category": "Italian restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aromas"
-    },
-    {
-      "name": "Bob's Bar - Koramangala",
-      "rating": "4.3",
-      "category": "Bar",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bob%27s%20Bar%20-%20Koramangala"
-    },
-    {
-      "name": "House of Commons",
-      "rating": "4.2",
-      "category": "Bar & grill",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=House%20of%20Commons"
     }
   ]
 }
