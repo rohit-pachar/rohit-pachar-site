@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 84,
+  "totalPlaces": 85,
   "places": [
+    {
+      "name": "The Great Bear Kitchen & Microbrewery",
+      "rating": "4.6",
+      "category": "Brewery",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20Great%20Bear%20Kitchen%20%26%20Microbrewery"
+    },
     {
       "name": "Rocky's Cafe",
       "rating": "4.4",
@@ -116,12 +122,6 @@
       "rating": "4.1",
       "category": "Diagnostic center",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tomato%27s%20Nashik%20Restaurant%20%26%20Bar"
-    },
-    {
-      "name": "Aromas",
-      "rating": "4.1",
-      "category": "Italian restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Aromas"
     }
   ]
 }
