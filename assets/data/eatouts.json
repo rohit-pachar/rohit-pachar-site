@@ -1,8 +1,26 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 85,
+  "totalPlaces": 88,
   "places": [
+    {
+      "name": "Irfan's Dastarkhwan",
+      "rating": "4.0",
+      "category": "Family restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Irfan%27s%20Dastarkhwan"
+    },
+    {
+      "name": "Rehmatullah Hotel",
+      "rating": "4.8",
+      "category": "Indian restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Rehmatullah%20Hotel"
+    },
+    {
+      "name": "Al-Amaan Turkish Kebabs",
+      "rating": "4.4",
+      "category": "Kebab shop",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Al-Amaan%20Turkish%20Kebabs"
+    },
     {
       "name": "The Great Bear Kitchen & Microbrewery",
       "rating": "4.6",
@@ -104,24 +122,6 @@
       "rating": "4.4",
       "category": "Seafood restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jai%20Hind%20Lunch%20Home%2C%20Dadar%2C%20Opp%20Kohinoor%20Inst."
-    },
-    {
-      "name": "China Garden Fast Food (Mulund West)",
-      "rating": "4.0",
-      "category": "Chinese restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=China%20Garden%20Fast%20Food%20%28Mulund%20West%29"
-    },
-    {
-      "name": "Swa Varhadi Misal",
-      "rating": "4.5",
-      "category": "Restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Swa%20Varhadi%20Misal"
-    },
-    {
-      "name": "Tomato's Nashik Restaurant & Bar",
-      "rating": "4.1",
-      "category": "Diagnostic center",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tomato%27s%20Nashik%20Restaurant%20%26%20Bar"
     }
   ]
 }
