@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 88,
+  "totalPlaces": 89,
   "places": [
+    {
+      "name": "Chairish Cafe",
+      "rating": "4.7",
+      "category": "Cafe",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chairish%20Cafe"
+    },
     {
       "name": "Irfan's Dastarkhwan",
       "rating": "4.0",
@@ -116,12 +122,6 @@
       "rating": "4.8",
       "category": "Hamburger restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GOOD%20FLIPPIN%27%20BURGERS%C2%AE%20-%20Viviana%20Mall"
-    },
-    {
-      "name": "Jai Hind Lunch Home, Dadar, Opp Kohinoor Inst.",
-      "rating": "4.4",
-      "category": "Seafood restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jai%20Hind%20Lunch%20Home%2C%20Dadar%2C%20Opp%20Kohinoor%20Inst."
     }
   ]
 }
