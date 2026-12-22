@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 89,
+  "totalPlaces": 90,
   "places": [
+    {
+      "name": "Maahol Restaurant",
+      "rating": "3.9",
+      "category": "Restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Maahol%20Restaurant"
+    },
     {
       "name": "Chairish Cafe",
       "rating": "4.7",
@@ -116,12 +122,6 @@
       "rating": "4.0",
       "category": "North Indian restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fusion%20Dhaba"
-    },
-    {
-      "name": "GOOD FLIPPIN' BURGERS® - Viviana Mall",
-      "rating": "4.8",
-      "category": "Hamburger restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=GOOD%20FLIPPIN%27%20BURGERS%C2%AE%20-%20Viviana%20Mall"
     }
   ]
 }
