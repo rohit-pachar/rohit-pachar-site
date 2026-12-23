@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 90,
+  "totalPlaces": 91,
   "places": [
+    {
+      "name": "Chai Govindam (Chanderi)",
+      "rating": "4.2",
+      "category": "Tea store",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Chai%20Govindam%20%28Chanderi%29"
+    },
     {
       "name": "Maahol Restaurant",
       "rating": "3.9",
@@ -116,12 +122,6 @@
       "rating": "4.0",
       "category": "South Indian restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant"
-    },
-    {
-      "name": "Fusion Dhaba",
-      "rating": "4.0",
-      "category": "North Indian restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fusion%20Dhaba"
     }
   ]
 }
