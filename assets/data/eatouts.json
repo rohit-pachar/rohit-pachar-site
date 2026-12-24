@@ -1,8 +1,20 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 91,
+  "totalPlaces": 93,
   "places": [
+    {
+      "name": "Sea Fire Salt",
+      "rating": "4.5",
+      "category": "Seafood restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sea%20Fire%20Salt"
+    },
+    {
+      "name": "Eat Street Airport Foodcourt",
+      "rating": "4.8",
+      "category": "Food court",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eat%20Street%20Airport%20Foodcourt"
+    },
     {
       "name": "Chai Govindam (Chanderi)",
       "rating": "4.2",
@@ -110,18 +122,6 @@
       "rating": "4.2",
       "category": "Fine dining restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baati%20Chokha%20Restaurant"
-    },
-    {
-      "name": "Kake Da Hotel Andheri",
-      "rating": "4.6",
-      "category": "North Indian restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kake%20Da%20Hotel%20Andheri"
-    },
-    {
-      "name": "Banana Leaf Restaurant",
-      "rating": "4.0",
-      "category": "South Indian restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Banana%20Leaf%20Restaurant"
     }
   ]
 }
