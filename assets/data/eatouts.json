@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 93,
+  "totalPlaces": 94,
   "places": [
+    {
+      "name": "Khandani Rajdhani, RCity Mall, Ghatkopar",
+      "rating": "4.0",
+      "category": "Restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Khandani%20Rajdhani%2C%20RCity%20Mall%2C%20Ghatkopar"
+    },
     {
       "name": "Sea Fire Salt",
       "rating": "4.5",
@@ -116,12 +122,6 @@
       "rating": "4.3",
       "category": "North Indian restaurant",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20UP-65"
-    },
-    {
-      "name": "Baati Chokha Restaurant",
-      "rating": "4.2",
-      "category": "Fine dining restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Baati%20Chokha%20Restaurant"
     }
   ]
 }
