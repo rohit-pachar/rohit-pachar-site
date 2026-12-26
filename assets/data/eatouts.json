@@ -1,8 +1,14 @@
 {
   "listTitle": "Eatouts I had gone",
   "shareUrl": "https://maps.app.goo.gl/15Vi3PHz57bbX9aK9",
-  "totalPlaces": 94,
+  "totalPlaces": 95,
   "places": [
+    {
+      "name": "Taco Bell",
+      "rating": "3.9",
+      "category": "Tex-Mex restaurant",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taco%20Bell"
+    },
     {
       "name": "Khandani Rajdhani, RCity Mall, Ghatkopar",
       "rating": "4.0",
@@ -116,12 +122,6 @@
       "rating": "5.0",
       "category": "Cafe",
       "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ganga%20%26%20Grain"
-    },
-    {
-      "name": "Restaurant UP-65",
-      "rating": "4.3",
-      "category": "North Indian restaurant",
-      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Restaurant%20UP-65"
     }
   ]
 }
